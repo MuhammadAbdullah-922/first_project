@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+{{-- <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -10,4 +10,6 @@
     <a href="{{ route('about') }}">About</a>
     
 </body>
-</html>
+</html> --}}
+ @extends('layout.main_layout')
+

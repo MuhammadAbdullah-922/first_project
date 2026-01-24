@@ -3,6 +3,9 @@ use Illuminate\Support\Facades\Route;
 Route::get('/', function () {
     return view('welcome');
 })->name('home');
+Route::get('/post', function () {
+    return view('post');
+})->name('post');
 
 /*Routing with Multiparameters and methods
 Route::get('/about/{id?}/comment/{comment_id?}', function( string $id=null , string $comment_id=null){
@@ -93,3 +96,5 @@ route::fallback(function(){
     return"<h1>The page not found error</h1>";
 
 });
+
+

@@ -1,3 +1,6 @@
+
+@extends("layout.main_layout")
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
